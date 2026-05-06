@@ -1,0 +1,20 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+    create-schemas: true
+
+# Raise rate limit so tests don't exhaust it before account lockout (5 attempts) kicks in
+app:
+  rate-limit:
+    auth-endpoints:
+      capacity: 100
+      refill-tokens: 100
+      refill-period: PT1M
+
+logging:
+  level:
+    org.hibernate.SQL: WARN
+    com.salonsaas: DEBUG

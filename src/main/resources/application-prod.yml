@@ -1,0 +1,11 @@
+springdoc:
+  swagger-ui:
+    enabled: false
+  api-docs:
+    enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.salonsaas: INFO
+    org.hibernate.SQL: WARN
